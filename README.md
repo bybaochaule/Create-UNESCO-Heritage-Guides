@@ -26,13 +26,3 @@ Install the `create-unesco-heritage-guides` folder using the current skill-insta
 ## Boundaries
 
 This skill creates educational heritage content. It does not handle bookings, ordinary itineraries, destination marketing, or unsupported claims about UNESCO status. Current preservation and visitor-access information requires current source access. It does not grant image, map, footage, logo, or archival reuse rights.
-
-## GitHub metadata
-
-- Repository name: `create-unesco-heritage-guides`
-- Description: `Create evidence-based UNESCO World Heritage education packages for classrooms, museums, travel educators, and documentary creators.`
-- Topics: `agent-skills`, `skill-md`, `unesco`, `world-heritage`, `heritage-education`, `museum-education`, `classroom-resources`, `documentary-research`
-- Suggested first release: `v1.0.0`
-- Validated environment: Codex skill package validator and manual behavioral contract review
-
-No license has been selected. Choose and add a license before public redistribution.
