@@ -1,0 +1,4 @@
+interface:
+  display_name: "UNESCO Heritage Guide Builder"
+  short_description: "Create evidence-based heritage education kits"
+  default_prompt: "Use $create-unesco-heritage-guides to create an audience-ready education package for a UNESCO World Heritage Site."
